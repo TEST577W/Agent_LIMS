@@ -1,0 +1,46 @@
+# 知识卡导出索引文件
+schema_version: 1
+locale: zh-CN
+branch: Q0DeR-MaG1C-BrAnCh-Fo2-NoN-GiT-Or-No-C0MmIt
+exported_at: "2026-06-05T02:41:59Z"
+modules:
+    "":
+        dir_name: 企业级 RAG 知识库服务
+        title: 企业级 RAG 知识库服务
+        scope:
+            - main.py
+            - requirements.txt
+            - requirements - 副本.txt
+            - config/
+            - route/
+            - src/
+            - .env
+            - .vscode\settings.json
+            - config\rag_config.yaml
+            - files\TestStandards.pdf
+            - route\__init__.py
+            - route\rag_router.py
+            - src\__init__.py
+            - src\rag\__init__.py
+            - src\rag\api\__init__.py
+            - src\rag\api\rag_service.py
+            - src\rag\config.py
+            - src\rag\document_processor\__init__.py
+            - src\rag\document_processor\chunker.py
+            - src\rag\document_processor\pdf_converter.py
+            - src\rag\embedding\__init__.py
+            - src\rag\embedding\embedder.py
+            - src\rag\knowledge_base\__init__.py
+            - src\rag\knowledge_base\manager.py
+            - src\rag\metadata_store\postgres_store.py
+            - src\rag\permission\__init__.py
+            - src\rag\permission\rbac.py
+            - src\rag\retriever\__init__.py
+            - src\rag\retriever\hybrid_retriever.py
+            - src\rag\retriever\reranker.py
+            - src\rag\vector_store\__init__.py
+            - src\rag\vector_store\milvus_store.py
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []

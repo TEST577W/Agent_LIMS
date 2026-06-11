@@ -1,0 +1,6 @@
+export { Home } from './Home'
+export { ChatPage } from './ChatPage'
+export { SessionsPage } from './SessionsPage'
+export { ToolsPage } from './ToolsPage'
+export { KnowledgeBasesPage } from './KnowledgeBasesPage'
+export { PluginsPage } from './PluginsPage'
